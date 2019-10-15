@@ -30,3 +30,7 @@ Possible values (ignores capitalization):
 * shovel
 
 Chestplate, boots, helmet, and leggings can show up together, the id will be postfixed with the type.
+
+### Material ID
+
+The id of a tool or armor material to use for this item.
